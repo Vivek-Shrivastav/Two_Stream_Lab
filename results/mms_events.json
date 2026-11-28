@@ -1,17 +1,7 @@
 {
-  "last_updated_utc": "2026-11-28T15:02:33.528067+00:00",
+  "last_updated_utc": "2026-11-28T23:21:43.505370+00:00",
   "n_events": 500,
   "events": [
-    {
-      "type": "HIGH_B_FIELD",
-      "severity": "MODERATE",
-      "time": "2026-05-12T19:27:58Z",
-      "values": {
-        "B_max_nT": 37.452,
-        "B_mean_nT": 6.795
-      },
-      "explanation": "Unusually large magnetic field: B_max = 37.5 nT (12.8\u03c3 above mean). Possible causes: magnetospheric compression, flux tube boundary, current sheet crossing, or reconnection inflow region."
-    },
     {
       "type": "ELECTRON_HOLE_BURST",
       "severity": "HIGH",
@@ -4865,6 +4855,16 @@
         "spectral_index": -2.636
       },
       "explanation": "Unusually steep magnetic power spectrum: \u03b1 = -2.636 (much steeper than Kolmogorov \u03b1 = -5/3 = -1.667). This indicates enhanced dissipation at sub-ion scales, possibly due to Landau damping of kinetic Alfv\u00e9n waves or reconnection-driven turbulence. Active Langmuir/TSI waves can inject energy into the perpendicular direction, feeding into the turbulent cascade."
+    },
+    {
+      "type": "HIGH_B_FIELD",
+      "severity": "HIGH",
+      "time": "2026-08-30T17:21:43Z",
+      "values": {
+        "B_max_nT": 2221.37,
+        "B_mean_nT": 846.722
+      },
+      "explanation": "Unusually large magnetic field: B_max = 2221.4 nT (2.0\u03c3 above mean). Possible causes: magnetospheric compression, flux tube boundary, current sheet crossing, or reconnection inflow region."
     }
   ]
 }
