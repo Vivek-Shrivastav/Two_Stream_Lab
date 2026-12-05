@@ -1,8 +1,8 @@
 {
-  "fetched_utc": "2026-12-04T20:18:31.666771+00:00",
+  "fetched_utc": "2026-12-05T06:01:30.788142+00:00",
   "data_window_utc": [
-    "2026-09-05T14:18:31Z",
-    "2026-09-05T20:18:31Z"
+    "2026-09-06T00:01:30Z",
+    "2026-09-06T06:01:30Z"
   ],
   "data_window_note": "MMS L2 data ~90 days behind real-time",
   "spacecraft": "MMS-1",
