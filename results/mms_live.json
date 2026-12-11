@@ -1,8 +1,8 @@
 {
-  "fetched_utc": "2026-12-10T13:00:54.598720+00:00",
+  "fetched_utc": "2026-12-11T08:53:40.250849+00:00",
   "data_window_utc": [
-    "2026-09-11T07:00:54Z",
-    "2026-09-11T13:00:54Z"
+    "2026-09-12T02:53:40Z",
+    "2026-09-12T08:53:40Z"
   ],
   "data_window_note": "MMS L2 data ~90 days behind real-time",
   "spacecraft": "MMS-1",
@@ -12,7 +12,11 @@
   "magnetic_field": null,
   "electric_field": null,
   "electrons": null,
-  "ions": null,
+  "ions": {
+    "Ti_perp_eV": 2010.71,
+    "Ti_par_eV": 2231.94,
+    "Ti_ratio": 0.9416
+  },
   "theory_validation": {
     "available": false,
     "note": "No FPI-DES data for theory validation"
