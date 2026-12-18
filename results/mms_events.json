@@ -1,37 +1,7 @@
 {
-  "last_updated_utc": "2026-12-18T17:37:12.900864+00:00",
+  "last_updated_utc": "2026-12-18T21:36:12.847464+00:00",
   "n_events": 500,
   "events": [
-    {
-      "type": "ELECTRON_BEAM_DETECTED",
-      "severity": "MODERATE",
-      "time": "2026-05-14T01:20:40Z",
-      "values": {
-        "Ve_mean_kms": 412.0,
-        "Ve_max_kms": 580.19
-      },
-      "explanation": "Fast electron beam: mean V_e = 412.0 km/s > 300 km/s threshold. Ratio v_beam/v_th = 0.1146. When v_beam >> v_thermal, the electron velocity distribution function develops a positive slope df/dv > 0 at v_phase = \u03c9_pe/k, which is the classical two-stream instability condition. Theory (Eq.18) predicts maximum growth rate \u03b3_max at k_res = \u03c9_pe/v_beam."
-    },
-    {
-      "type": "HIGH_B_FIELD",
-      "severity": "MODERATE",
-      "time": "2026-05-14T07:03:19Z",
-      "values": {
-        "B_max_nT": 23.366,
-        "B_mean_nT": 6.231
-      },
-      "explanation": "Unusually large magnetic field: B_max = 23.4 nT (15.9\u03c3 above mean). Possible causes: magnetospheric compression, flux tube boundary, current sheet crossing, or reconnection inflow region."
-    },
-    {
-      "type": "ELECTRON_BEAM_DETECTED",
-      "severity": "MODERATE",
-      "time": "2026-05-14T07:03:19Z",
-      "values": {
-        "Ve_mean_kms": 445.58,
-        "Ve_max_kms": 579.62
-      },
-      "explanation": "Fast electron beam: mean V_e = 445.6 km/s > 300 km/s threshold. Ratio v_beam/v_th = 0.1318. When v_beam >> v_thermal, the electron velocity distribution function develops a positive slope df/dv > 0 at v_phase = \u03c9_pe/k, which is the classical two-stream instability condition. Theory (Eq.18) predicts maximum growth rate \u03b3_max at k_res = \u03c9_pe/v_beam."
-    },
     {
       "type": "HIGH_B_FIELD",
       "severity": "MODERATE",
@@ -4866,6 +4836,34 @@
         "Ve_max_kms": 48812.22
       },
       "explanation": "Fast electron beam: mean V_e = 5859.1 km/s > 300 km/s threshold. Ratio v_beam/v_th = 0.087. When v_beam >> v_thermal, the electron velocity distribution function develops a positive slope df/dv > 0 at v_phase = \u03c9_pe/k, which is the classical two-stream instability condition. Theory (Eq.18) predicts maximum growth rate \u03b3_max at k_res = \u03c9_pe/v_beam."
+    },
+    {
+      "type": "ELECTRON_HOLE_BURST",
+      "severity": "HIGH",
+      "time": "2026-09-19T15:36:12Z",
+      "values": {
+        "n_holes": 480
+      },
+      "explanation": "480 electron holes (bipolar E\u2225 events) detected in 6 hours. This is unusually high activity, indicating an active or recently saturated two-stream instability. These phase-space vortices are the direct nonlinear saturation products of Langmuir wave trapping (Bernstein et al. 1957, Graham et al. 2016 GRL)."
+    },
+    {
+      "type": "ELECTRON_BEAM_DETECTED",
+      "severity": "HIGH",
+      "time": "2026-09-19T15:36:12Z",
+      "values": {
+        "Ve_mean_kms": 5199.17,
+        "Ve_max_kms": 48910.3
+      },
+      "explanation": "Fast electron beam: mean V_e = 5199.2 km/s > 300 km/s threshold. Ratio v_beam/v_th = 0.075. When v_beam >> v_thermal, the electron velocity distribution function develops a positive slope df/dv > 0 at v_phase = \u03c9_pe/k, which is the classical two-stream instability condition. Theory (Eq.18) predicts maximum growth rate \u03b3_max at k_res = \u03c9_pe/v_beam."
+    },
+    {
+      "type": "STEEP_TURBULENCE_SPECTRUM",
+      "severity": "MODERATE",
+      "time": "2026-09-19T15:36:12Z",
+      "values": {
+        "spectral_index": -2.757
+      },
+      "explanation": "Unusually steep magnetic power spectrum: \u03b1 = -2.757 (much steeper than Kolmogorov \u03b1 = -5/3 = -1.667). This indicates enhanced dissipation at sub-ion scales, possibly due to Landau damping of kinetic Alfv\u00e9n waves or reconnection-driven turbulence. Active Langmuir/TSI waves can inject energy into the perpendicular direction, feeding into the turbulent cascade."
     }
   ]
 }
