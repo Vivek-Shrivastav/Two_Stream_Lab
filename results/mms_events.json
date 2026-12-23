@@ -1,17 +1,7 @@
 {
-  "last_updated_utc": "2026-12-23T13:06:17.405076+00:00",
+  "last_updated_utc": "2026-12-23T22:34:08.650538+00:00",
   "n_events": 500,
   "events": [
-    {
-      "type": "ELECTRON_BEAM_DETECTED",
-      "severity": "MODERATE",
-      "time": "2026-05-15T12:59:41Z",
-      "values": {
-        "Ve_mean_kms": 570.9,
-        "Ve_max_kms": 619.15
-      },
-      "explanation": "Fast electron beam: mean V_e = 570.9 km/s > 300 km/s threshold. Ratio v_beam/v_th = 0.2017. When v_beam >> v_thermal, the electron velocity distribution function develops a positive slope df/dv > 0 at v_phase = \u03c9_pe/k, which is the classical two-stream instability condition. Theory (Eq.18) predicts maximum growth rate \u03b3_max at k_res = \u03c9_pe/v_beam."
-    },
     {
       "type": "ELECTRON_BEAM_DETECTED",
       "severity": "HIGH",
@@ -4864,6 +4854,16 @@
         "Ve_max_kms": 40691.2
       },
       "explanation": "Fast electron beam: mean V_e = 740.9 km/s > 300 km/s threshold. Ratio v_beam/v_th = 0.0612. When v_beam >> v_thermal, the electron velocity distribution function develops a positive slope df/dv > 0 at v_phase = \u03c9_pe/k, which is the classical two-stream instability condition. Theory (Eq.18) predicts maximum growth rate \u03b3_max at k_res = \u03c9_pe/v_beam."
+    },
+    {
+      "type": "HIGH_B_FIELD",
+      "severity": "MODERATE",
+      "time": "2026-09-24T16:34:08Z",
+      "values": {
+        "B_max_nT": 436.165,
+        "B_mean_nT": 133.8
+      },
+      "explanation": "Unusually large magnetic field: B_max = 436.2 nT (3.4\u03c3 above mean). Possible causes: magnetospheric compression, flux tube boundary, current sheet crossing, or reconnection inflow region."
     }
   ]
 }
