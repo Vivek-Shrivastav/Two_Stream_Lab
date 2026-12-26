@@ -1,28 +1,7 @@
 {
-  "last_updated_utc": "2026-12-26T04:37:50.735908+00:00",
+  "last_updated_utc": "2026-12-26T12:26:31.373295+00:00",
   "n_records": 720,
   "records": [
-    {
-      "utc": "2026-05-31T19:14:49.255753+00:00",
-      "data_utc": "2026-03-02T13:14:49Z",
-      "B_mean_nT": 3.52,
-      "B_alpha": -2.075,
-      "Ne_cc": null,
-      "fpe_kHz": null,
-      "Ve_kms": null,
-      "Tpar_eV": null,
-      "Tperp_eV": null,
-      "Tratio": null,
-      "A": null,
-      "dfdv": null,
-      "n_holes": null,
-      "beam": false,
-      "langmuir": false,
-      "chain": false,
-      "tsi_status": "QUIET",
-      "tsi_score": 0,
-      "n_events": 0
-    },
     {
       "utc": "2026-06-01T03:54:40.885981+00:00",
       "data_utc": "2026-03-02T21:54:40Z",
@@ -15121,6 +15100,27 @@
       "tsi_status": "PROBABLE",
       "tsi_score": 6,
       "n_events": 2
+    },
+    {
+      "utc": "2026-12-26T12:26:31.373295+00:00",
+      "data_utc": "2026-09-27T06:26:31Z",
+      "B_mean_nT": 17.117,
+      "B_alpha": -2.579,
+      "Ne_cc": 0.0324,
+      "fpe_kHz": 1.616,
+      "Ve_kms": 3540.37,
+      "Tpar_eV": 23564.72,
+      "Tperp_eV": 25375.46,
+      "Tratio": 0.9151,
+      "A": -0.0849,
+      "dfdv": 0.0389,
+      "n_holes": 37,
+      "beam": true,
+      "langmuir": false,
+      "chain": false,
+      "tsi_status": "PROBABLE",
+      "tsi_score": 6,
+      "n_events": 3
     }
   ]
 }
