@@ -1,17 +1,7 @@
 {
-  "last_updated_utc": "2026-12-29T01:29:07.329545+00:00",
+  "last_updated_utc": "2026-12-29T14:33:24.185771+00:00",
   "n_events": 500,
   "events": [
-    {
-      "type": "HIGH_B_FIELD",
-      "severity": "MODERATE",
-      "time": "2026-05-18T06:34:18Z",
-      "values": {
-        "B_max_nT": 12.252,
-        "B_mean_nT": 4.303
-      },
-      "explanation": "Unusually large magnetic field: B_max = 12.3 nT (9.3\u03c3 above mean). Possible causes: magnetospheric compression, flux tube boundary, current sheet crossing, or reconnection inflow region."
-    },
     {
       "type": "HIGH_B_FIELD",
       "severity": "MODERATE",
@@ -4863,6 +4853,15 @@
         "predicted_gamma": 0.35355
       },
       "explanation": "Both TSI and Weibel conditions are simultaneously active. PIC simulations (Innocenti et al. 2017) show: beam drives Langmuir waves \u2192 Langmuir waves scatter electrons into \u22a5 direction \u2192 builds T\u22a5 > T\u2225 \u2192 drives Weibel electromagnetic waves. This is one of the first observational windows where this chain may be directly tested with MMS data."
+    },
+    {
+      "type": "ELECTRON_HOLE_BURST",
+      "severity": "HIGH",
+      "time": "2026-09-30T08:33:24Z",
+      "values": {
+        "n_holes": 24
+      },
+      "explanation": "24 electron holes (bipolar E\u2225 events) detected in 6 hours. This is unusually high activity, indicating an active or recently saturated two-stream instability. These phase-space vortices are the direct nonlinear saturation products of Langmuir wave trapping (Bernstein et al. 1957, Graham et al. 2016 GRL)."
     }
   ]
 }
